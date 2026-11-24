@@ -3,9 +3,8 @@
 *Oxygen Not Included: now with actual reasons for the oxygen to be not included.*
 
 > [!WARNING]
-> **Early alpha release (`v0.1.0-alpha.2`).** Expect bugs, missing features and changes between
-> releases, including to the API. It replaces one game file,
-> supports one game build (744825), and runs on Windows only. Keep backups of saves you care
+> **Status: beta (`v0.1.0-beta.1`).** Interfaces can still change between releases.
+> It replaces one game file, targets U60, build 764025, Spaced Out, and runs on Windows only. Keep backups of saves you care
 > about, and report problems in the issues of the repository they concern.
 
 An open replacement for Oxygen Not Included's native simulation library, a managed API that
@@ -22,7 +21,7 @@ pressure, gas dissolved in liquids, and phase change that costs and releases rea
 
 ## Releases
 
-Current: [Alpha 2 (`v0.1.0-alpha.2`)](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/releases/tag/v0.1.0-alpha.2)
+Current: [Beta 1 (`v0.1.0-beta.1`)](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/releases/tag/v0.1.0-beta.1)
 
 Each link opens that repository's releases, newest first:
 
@@ -32,21 +31,22 @@ Each link opens that repository's releases, newest first:
 - [oni-sdk-docs releases](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/releases): the release notes, guides and preview films
 - [oni-sim-visualizer releases](https://github.com/Salacious-Oni-Dev/oni-sim-visualizer/releases): the simulation visualizer
 - [oni-sim-vanilla releases](https://github.com/Salacious-Oni-Dev/oni-sim-vanilla/releases): the plain vanilla-behaving `SimDLL.dll`
-- [oni-dev-environment releases](https://github.com/Salacious-Oni-Dev/oni-dev-environment/releases): the development copy of the game (unchanged since `v0.1.0-alpha.1`)
+- [oni-dev-environment releases](https://github.com/Salacious-Oni-Dev/oni-dev-environment/releases): the development copy of the game
 
 Browse the project online: the [Project Navigator](https://salacious-oni-dev.github.io/oni-sdk-docs/navigator/navigator.html) lists every simulation system, the machines whose recipes hide physics, and which elements exist.
 
 [![The Project Navigator: the periodic table of which elements the game has, the substances list, and the Systems, Conversions and Graph tabs](https://raw.githubusercontent.com/Salacious-Oni-Dev/.github/main/profile/navigator-preview.png)](https://salacious-oni-dev.github.io/oni-sdk-docs/navigator/navigator.html)
 
-## Alpha 2 (current release)
+## Beta 1 (current release)
 
-Alpha 2 (`v0.1.0-alpha.2`) adds liquid depth pressure, several diseases per cell, an odour field,
-smoke, fire and the buildings that use it, and rooms whose air condenses and exchanges heat, and a
-new mod, Mod 5: Stationeers' IC10 programmable chips, reading and driving the game's own buildings.
-Each repository's `CHANGELOG.md` lists the release in full.
+Beta 1 (`v0.1.0-beta.1`) targets U60, build 764025, Spaced Out. It adds Mars and its landing
+(Mod 3 Dynamic Planet), rocket barter (Mod 4 Planetary Logistics), walkable lander decks
+(Mod 6 Rocket Interiors), Real Water and Backwards Physics. The framework adds chemistry,
+planetary environments and logistics APIs at API level 0.3. LiveDev has its first public release
+for mod authors. Each repository's `CHANGELOG.md` lists the release in full.
 
-[Release notes](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/releases/tag/v0.1.0-alpha.2) ·
-[What is in Alpha 2, and its known limitations](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/blob/main/NEXT-ALPHA.md#alpha-2)
+[Release notes](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/releases/tag/v0.1.0-beta.1) ·
+[What is in Beta 1, and its known limitations](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/blob/main/NEXT-ALPHA.md#beta-1)
 
 ## Where to start
 
@@ -64,16 +64,17 @@ Each repository's `CHANGELOG.md` lists the release in full.
 |---|---|
 | [oni-sdk-docs](https://github.com/Salacious-Oni-Dev/oni-sdk-docs) | the guides: what the SDK is, how its parts fit together, installing and removing it, compatibility, and writing a mod |
 | [oni-sim-replacement](https://github.com/Salacious-Oni-Dev/oni-sim-replacement) | the replacement `SimDLL.dll`, with an extension surface for mods |
-| [oni-framework-api](https://github.com/Salacious-Oni-Dev/oni-framework-api) | the managed API mods call, as two mods: `OniFramework.Library`, which needs no SDK simulation library, and `OniFramework`, the simulation half |
-| [oni-flagship-mods](https://github.com/Salacious-Oni-Dev/oni-flagship-mods) | Mod 1, Physical Thermodynamics + Fluid Dynamics; Mod 2, Matter / Environmental Physics; and Mod 5, Automation / IC10 |
+| [oni-framework-api](https://github.com/Salacious-Oni-Dev/oni-framework-api) | the managed API mods call, as two mods: `OniFramework.Library`, which needs no SDK simulation library, and `OniFramework`, the simulation half; API level 0.3 |
+| [oni-flagship-mods](https://github.com/Salacious-Oni-Dev/oni-flagship-mods) | Mod 1, Physical Thermodynamics + Fluid Dynamics; Mod 2, Matter / Environmental Physics; Mod 3, Dynamic Planet; Mod 4, Planetary Logistics; Mod 5, Automation / IC10; Mod 6, Rocket Interiors; Real Water; and Backwards Physics |
 | [oni-sim-visualizer](https://github.com/Salacious-Oni-Dev/oni-sim-visualizer) | a standalone viewer for the simulation's state, from a recording or a running game |
-| [oni-dev-environment](https://github.com/Salacious-Oni-Dev/oni-dev-environment) | a debuggable development copy of the game, with its own data and the game's debug tools working again |
-| [oni-sim-vanilla](https://github.com/Salacious-Oni-Dev/oni-sim-vanilla) | a plain `SimDLL.dll` that behaves like the game's own, with no extensions and every part documented; frozen, and not used by the SDK |
+| [oni-dev-environment](https://github.com/Salacious-Oni-Dev/oni-dev-environment) | a debuggable development copy of the game, with its own data and the game's debug tools working again; profiler support for build 764025, intro audio cleanup and LiveDev setup |
+| [oni-livedev](https://github.com/Salacious-Oni-Dev/oni-livedev) | hot reload for mod code: edit, save, and the change runs in the open game; first public release |
+| [oni-sim-vanilla](https://github.com/Salacious-Oni-Dev/oni-sim-vanilla) | a plain `SimDLL.dll` that behaves like the game's own, with no extensions and every part documented; frozen, and not used by the SDK; unchanged, with comparison target build 744825 |
 
 Mods built on the SDK need one of two framework mods, both in the
 [oni-framework-api](https://github.com/Salacious-Oni-Dev/oni-framework-api) release: a mod that uses
 the replacement simulation library needs `OniFramework` together with `OniFramework.Library`, which
-it is built on; a mod that does not needs only `OniFramework.Library` 1.2 or later, and runs on the
+it is built on; a mod that does not needs only `OniFramework.Library` 1.3 or later, and runs on the
 game's own `SimDLL.dll`.
 
 Mods that stand on their own, including a frame-rate and load-time mod and a garbage-collector
@@ -94,12 +95,7 @@ covers exactly what is replaced and how to get back to the unmodified game.
 
 ## What comes next
 
-Releases follow a regular cadence, currently a trial of about ten days between releases. Alpha 2
-adds liquids with real depth pressure, several diseases sharing a cell, an odour field, and smoke
-and fire that conserve what burns, and the first release of programmable automation built on
-Stationeers' IC10. Built in development and shown as a preview: a first trade route between
-planets and a chlor-alkali cell. Further out are a Mars planet with its own atmosphere and day and
-night, and planetary logistics between colonies.
+Releases follow a regular cadence, currently a trial of about ten days between releases.
 [What comes next](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/blob/main/NEXT-ALPHA.md) has
 the detail.
 
