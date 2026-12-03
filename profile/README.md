@@ -19,6 +19,12 @@ pressure, gas dissolved in liquids, and phase change that costs and releases rea
 <a href="https://github.com/Salacious-Oni-Dev/oni-sim-visualizer#showcase-videos"><img src="https://github.com/Salacious-Oni-Dev/oni-sim-visualizer/raw/main/media/simviz-interactive.gif" width="24%" alt="The simulation visualizer"></a>
 </p>
 
+**Kanim2 and Kanim Studio.** [Kanim Studio](https://github.com/Salacious-Oni-Dev/oni-livedev) ships inside the
+OniLiveDev host mod for creating and editing animations and exporting buildings to their own mods.
+[Kanim2](https://github.com/Salacious-Oni-Dev/oni-framework-api) represents kanims as YAML or JSON plus PNGs,
+with conversion to and from game kanims that preserves their bytes on a round trip.
+The framework's `OniFramework.Studio` runtime lets exported studio buildings run without the studio.
+
 ## Releases
 
 Current: [Beta 1 (`v0.1.0-beta.1`)](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/releases/tag/v0.1.0-beta.1)
